@@ -49,15 +49,6 @@ void setup()
   lcd_i2c.setCursor(0, 0);      // move cursor to   (0, 0)
   lcd_i2c.print("Done: Asiha Al-Amri");       // print message at (0, 0)
   lcd_i2c.setCursor(0, 1);      // move cursor to   (2, 1)
-  lcd_i2c.print(" Ayat Al-Masiroor  "); // print message at (2, 1)
-  //delay(2000);                  // display the above for two seconds
-  //lcd_i2c.clear();                  // clear display
-  lcd_i2c.setCursor(0, 2);          // move cursor to   (3, 0)
-  lcd_i2c.print("Mariyam Al-Hashimi ");        // print message at (3, 0)
-  lcd_i2c.setCursor(0, 3);          // move cursor to   (0, 1)
-  lcd_i2c.print("  Fida Al-Maskry   "); // print message at (0, 1)
-  delay(2000);
-  lcd_i2c.clear();
 }
  
 void loop()
